@@ -30,3 +30,11 @@ SQL-скрипти серверного програмування розміщ�
 - `lab_5_complex_transaction.sql` — атомарна бізнес-транзакція оформлення замовлення;
 - `lab_5_explain.sql` — діагностика `EXPLAIN` та створення `idx_products_price`;
 - `4_explain_analysis.md` — порівняння планів виконання до та після індексації.
+
+
+## Лабораторна робота №6 (DCL та SQL/JSON)
+
+Артефакти роботи розміщено в директорії [`/lab_6/`](./lab_6/):
+- `lab_6_basic_dcl.sql`, `lab_6_basic_json.sql` — базові завдання з розмежування прав і `JSON_OBJECT()`;
+- `lab_6_adv_dcl.sql`, `lab_6_adv_test.sql` — гранульована політика доступу для `shop_analyst` та її тестування;
+- `lab_6_adv_json.sql` — вкладений JSON через `JSON_OBJECT()` і `JSON_ARRAYAGG()`.
