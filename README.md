@@ -20,3 +20,13 @@ SQL-скрипти серверного програмування розміщ�
 - `lab_4_procedure.sql` — збережена процедура `sp_AddNewProduct` із валідацією;
 - `lab_4_trigger.sql` — тригер `trg_Products_BeforeUpdate` для оновлення `updated_at`;
 - `lab_4_tests.sql` — демонстраційні запити для тестування створених об’єктів.
+
+
+## Лабораторна робота №5 (Транзакції та індекси)
+
+Артефакти роботи розміщено в директорії [`/lab_5/`](./lab_5/):
+- `lab_5_commit.sql`, `lab_5_rollback.sql` — демонстрація `COMMIT` та `ROLLBACK`;
+- `lab_5_index.sql` — створення індексу `idx_users_name`;
+- `lab_5_complex_transaction.sql` — атомарна бізнес-транзакція оформлення замовлення;
+- `lab_5_explain.sql` — діагностика `EXPLAIN` та створення `idx_products_price`;
+- `4_explain_analysis.md` — порівняння планів виконання до та після індексації.
