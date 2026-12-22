@@ -4,3 +4,10 @@
 
 ## Документація схеми
 Інтерактивна веб-документація: https://dbdocs.io/midas991/db-shop-mart
+
+## Лабораторна робота №3 (DML та DQL)
+
+SQL-запити для маніпулювання даними та аналітичних вибірок розміщено в директорії [`/lab_3/`](./lab_3/):
+- `lab_3_DML.sql` — базові CRUD-операції (`INSERT`, `UPDATE`, `DELETE`);
+- `lab_3_DQL.sql` — вибірки з фільтрацією (`WHERE` + `AND`, `OR`, `IN`, `LIKE`) та сортуванням (`ORDER BY`);
+- `lab_3_DQL_extra.sql` — агрегація (`COUNT`, `SUM`, `AVG`, `MIN`, `MAX`, `GROUP BY`, `HAVING`), `INNER JOIN`/`LEFT JOIN`, підзапит і `UNION`.
