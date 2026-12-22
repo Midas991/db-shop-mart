@@ -11,3 +11,12 @@ SQL-запити для маніпулювання даними та аналі�
 - `lab_3_DML.sql` — базові CRUD-операції (`INSERT`, `UPDATE`, `DELETE`);
 - `lab_3_DQL.sql` — вибірки з фільтрацією (`WHERE` + `AND`, `OR`, `IN`, `LIKE`) та сортуванням (`ORDER BY`);
 - `lab_3_DQL_extra.sql` — агрегація (`COUNT`, `SUM`, `AVG`, `MIN`, `MAX`, `GROUP BY`, `HAVING`), `INNER JOIN`/`LEFT JOIN`, підзапит і `UNION`.
+
+
+## Лабораторна робота №4 (Представлення, процедури та тригери)
+
+SQL-скрипти серверного програмування розміщено в директорії [`/lab_4/`](./lab_4/):
+- `lab_4_view.sql` — представлення `v_Detailed_Orders`;
+- `lab_4_procedure.sql` — збережена процедура `sp_AddNewProduct` із валідацією;
+- `lab_4_trigger.sql` — тригер `trg_Products_BeforeUpdate` для оновлення `updated_at`;
+- `lab_4_tests.sql` — демонстраційні запити для тестування створених об’єктів.
